@@ -68,6 +68,7 @@ ${header(l, locales)}
 <section id="download" class="download wrap" aria-labelledby="download-title"><img src="/img/adaptive-icon.png" width="80" height="80" alt=""><h2 id="download-title">${esc(l.download)}</h2><p>${esc(l.appName)}</p>${stores}</section>
 </main>
 <footer class="wrap"><p>© 2026 Mikhail Kostin · ${esc(l.appName)}</p><nav><a href="privacy-policy.html">${esc(l.privacy)}</a><a href="support.html">${esc(l.support)}</a><a href="mailto:support@kostin.app">support@kostin.app</a></nav></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "33730df9650b46cfa2bc99e1d98fb1cd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>\n`;
 }
